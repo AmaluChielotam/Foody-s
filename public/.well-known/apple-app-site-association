@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "Z42DRH589F.com.foodys.app",
+          "Z42DRH589F.com.lomeezehi.foodys"
+        ],
+        "components": [
+          {
+            "/": "/restaurant/*",
+            "comment": "Matches restaurant deep links, e.g. /restaurant/42"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "Z42DRH589F.com.foodys.app",
+      "Z42DRH589F.com.lomeezehi.foodys",
+      "Z42DRH589F.com.foodys.app.dev"
+    ]
+  }
+}

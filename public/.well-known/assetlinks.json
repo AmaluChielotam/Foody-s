@@ -1,0 +1,23 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.foodys.app",
+      "sha256_cert_fingerprints": [
+        "B2:AF:11:08:BA:A6:3E:CD:A1:C7:88:14:69:89:D0:20:70:AB:C3:3C:1F:62:F4:4B:38:1B:A9:61:FA:94:68:02",
+        "72:95:BF:24:46:E9:23:0F:BB:6D:FF:9D:74:D2:99:DE:A8:02:11:BC:9B:FD:47:CE:C8:33:61:13:09:04:C3:2E"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lomeezehi.foodys",
+      "sha256_cert_fingerprints": [
+        "6D:17:9B:8E:F7:B1:FA:F0:3F:05:64:C5:39:50:A3:C7:9A:79:A3:14:7B:F7:39:95:EB:21:A3:B7:AE:D8:05:94"
+      ]
+    }
+  }
+]
